@@ -1,3 +1,7 @@
+## Projektstatus
+
+Detta repository innehåller en tidigare version av Reservvakt för Båtklubben. Applikationen har sedan dess vidareutvecklats och underhålls aktivt på en privat VPS, med uppdaterat gränssnitt, förbättrad bokningsfunktionalitet och ett utökat administrationsgränssnitt.
+
 # Reservvakt – Båtklubben
 
 A small booking calendar for backup guard shifts at the boat club.
